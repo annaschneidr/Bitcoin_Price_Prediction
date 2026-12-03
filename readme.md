@@ -1,0 +1,1 @@
+Process of finding the best model to predict the next closing price
